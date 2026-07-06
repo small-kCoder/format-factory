@@ -18,16 +18,8 @@ env/
 dist/
 build/
 
-# FFmpeg / FFprobe binaries (huge, downloaded separately per bin/README.txt)
-bin/ffmpeg.exe
-bin/ffmpeg
-bin/ffprobe.exe
-bin/ffprobe
-
-# User config and logs (created at runtime under ~/.format_factory/)
-# We only ignore the ones created INSIDE the repo if user points last_output_dir here.
-logs/
-.format_factory/
+# IDE-specific internals (Trae IDE keeps spec docs here)
+.trae/
 
 # IDE
 .vscode/
@@ -39,3 +31,4 @@ logs/
 .pytest_cache/
 .coverage
 htmlcov/
+
